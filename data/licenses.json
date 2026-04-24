@@ -3,6 +3,11 @@
     "e8e2aa634802bfbb": {
       "name": "Didu",
       "active": true
+    },
+  "machines": {
+    "bb84a21a83502e0f": {
+      "name": "PengYao",
+      "active": true
     }
   }
 }
