@@ -1,13 +1,8 @@
 {
-  "functions": {
-    "api/verify.py": {
-      "runtime": "python3.9"
-    }
-  },
-  "routes": [
+  "rewrites": [
     {
-      "src": "/verify",
-      "dest": "/api/verify.py"
+      "source": "/verify",
+      "destination": "/api/verify"
     }
   ]
 }
