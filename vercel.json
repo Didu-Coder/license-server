@@ -1,8 +1,9 @@
 {
-  "rewrites": [
-    {
-      "source": "/verify",
-      "destination": "/api/verify"
-    }
-  ]
+  "product": "NPC_WaveAnalyzer",
+  "expire_date": "2027-07-03",
+  "revoked": false,
+  "blocked_users": [],
+  "allowed_users": [],
+  "notice": "",
+  "sig": "9f884538d7fa2b702d814707765267c0e277611cba4d39b63a22d026c939343a"
 }
