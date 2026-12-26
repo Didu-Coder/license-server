@@ -1,12 +1,9 @@
 {
-  "machines": {
-    "c46b6a4c69402d55": {
-      "name": "Didu",
-      "active": true
-    },
-    "bb84a21a83502e0f": {
-      "name": "PengYao",
-      "active": true
-    }
-  }
+  "product": "NPC_WaveAnalyzer",
+  "expire_date": "2027-07-03",
+  "revoke": false,
+  "blocked_users": [],
+  "allowed_users": [],
+  "notice": "",
+  "sig": "942b9e17f14e600944e2d01ba607635e5ffc9897caa60b6e4a20b920ceff5530"
 }
