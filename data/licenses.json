@@ -2,8 +2,8 @@
   "product": "NPC_WaveAnalyzer",
   "expire_date": "2027-07-03",
   "revoke": false,
-  "Jianyu.Lin@nikon.com": [],
+  "jianyu.lin@nikon.com": [],
   "allowed_users": [],
   "notice": "",
-  "sig": "25aa70cd4db9b227aa8939aabde3fb9e46dd452fa28c1d8ca2a1594d01d875c9"
+  "sig": "87b5dc2f8c859b6a20a64615826f1b8a066f2371e6096374f29672dbb52e8cfa"
 }
