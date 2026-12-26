@@ -4,8 +4,9 @@
   "revoke": true,
   "blocked_users": [],
   "allowed_users": [
-    "jianyu.lin@nikon.com"
+    "jianyu.lin@nikon.com",
+    "sichao.dou@nikon.com"
   ],
   "notice": "",
-  "sig": "af7eaee7d7a40278c17ca9e7852ae361ba7536f9f2221cd26a95cb58ef8b6889"
+  "sig": "201ac9a802eecc67aae2909215fd1a997cda10d7e5337d36078d3af25d7cb38b"
 }
