@@ -1,13 +1,13 @@
 {
   "product": "NPC_WaveAnalyzer",
   "expire_date": "2027-07-03",
-  "revoke": true,
+  "revoke": false,
   "blocked_users": [],
   "allowed_users": [
-    "jianyu.lin@nikon.com",
+    "jianyu.ln@nikon.com",
     "sichao.dou@nikon.com",
     "Ersi.Cha@nikon.com"
   ],
   "notice": "",
-  "sig": "d519fdc9c32cfd5769519da9613eab9f532f4bae13ddc1b5587eda42e5524bd5"
+  "sig": "6ecf052209c36a435455c943f240b26087fff16964dc755e8904904cdac98b96"
 }
