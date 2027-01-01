@@ -4,10 +4,10 @@
   "revoke": false,
   "blocked_users": [],
   "allowed_users": [
-    "jianyu.ln@nikon.com",
+    "jianyu.lin@nikon.com",
     "sichao.dou@nikon.com",
     "Ersi.Cha@nikon.com"
   ],
   "notice": "",
-  "sig": "6ecf052209c36a435455c943f240b26087fff16964dc755e8904904cdac98b96"
+  "sig": "6af1fb4e38770ec02288b5bc919ef555bb6acea26609cb36109f25a8d9b79532"
 }
